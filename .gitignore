@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test, coverage and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---- IDE settings ----
+.vscode/
+.idea/
+.history/
+*.vsix
+
+# ---- Environment variables and secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Logs and temporary files ----
+*.log
+*.tmp
+*.swp
+*~
+
+# ---- Operating system files ----
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
